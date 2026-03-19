@@ -64,7 +64,7 @@ This project demonstrates clean architecture, scalable API design, and a polishe
 ---
 
 ## 📁 Project Structure
-root/
+```root/
 │
 ├── backend/
 │ ├── src/
@@ -76,8 +76,7 @@ root/
 │ ├── Dockerfile
 │
 ├── docker-compose.yml
-└── README.md
-
+└── README.md```
 ---
 
 ## ⚙️ Setup Instructions
